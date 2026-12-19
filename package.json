@@ -14,6 +14,6 @@
   "license": "MIT",
   "devDependencies": {
     "@catppuccin/palette": "^1.7.1",
-    "sass": "^1.89.2"
+    "sass": "^2.0.0"
   }
 }
